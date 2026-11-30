@@ -8,6 +8,7 @@ Recently, I have become deeply interested in **AI technologies**, especially in 
 ## 🏆 Award
 
 - **JPHACK2024 Sponsor Award**
+- **Global Exchange Project 2026 Discover World CAMP winner**
 
 ## 🎓 Activities & Membership
 
