@@ -47,9 +47,7 @@ Recently, I have become deeply interested in **AI technologies**, especially in 
 </div>
 
 
-<div align="center">
-<img height="450em" src="https://githubcard.com/nabenabi.svg"/>
-</div>
+[![nabenabi's GitHubCard](https://githubcard.com/nabenabi.svg?d=yyf2EWGV7o9s)](https://githubcard.com/nabenabi/card?utm_source=github&utm_medium=readme)
 
 ## 🎖️ Rank
 
