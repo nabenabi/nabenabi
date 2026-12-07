@@ -47,8 +47,9 @@ Recently, I have become deeply interested in **AI technologies**, especially in 
 </div>
 
 
-##  GitHub Stats
-![](https://github-readme-activity-graph.vercel.app/graph?username=nabenabi&theme=github-dark&cache_seconds=1&v=20260130)
+<div align="center">
+<img height="450em" src="https://githubcard.com/nabenabi.svg"/>
+</div>
 
 ## 🎖️ Rank
 
